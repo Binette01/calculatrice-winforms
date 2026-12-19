@@ -1,0 +1,16 @@
+# Build & cache Visual Studio / .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Fichiers temporaires / Windows
+Thumbs.db
+Desktop.ini
